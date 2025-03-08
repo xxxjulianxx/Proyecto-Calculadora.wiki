@@ -23,7 +23,7 @@ Extensibilidad: Permitir agregar nuevas operaciones sin modificar las existentes
 Fiabilidad: Manejo de errores en la entrada y ejecución precisa de operaciones.
 Usabilidad:Interfaz simple basada en la línea de comandos.
 Eficiencia:Algoritmos optimizados sin operadores aritméticos.
-Mantenibilidad:Código modular y bien documentado.
+
 
 3.R// 
 Definición de ASR’s (Architectural Significant Requirements)
