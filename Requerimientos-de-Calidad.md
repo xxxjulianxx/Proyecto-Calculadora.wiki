@@ -13,8 +13,7 @@ No Funcionales
 1. Debe ser eficiente y rápido en la ejecución de operaciones.
 2. Debe ser modular para facilitar la integración de nuevas funciones.
 3. Debe ser tolerante a errores en la entrada del usuario.
-4. Debe ser multiplataforma (Windows, Linux, Mac).
-5. Debe contar con pruebas unitarias y funcionales
+4. Debe contar con pruebas unitarias y funcionales
 
 2.R// 
 Priorización de Atributos de Calidad
