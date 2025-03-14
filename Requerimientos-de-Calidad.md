@@ -1,4 +1,4 @@
-# Requerimientos de la Calculadora sin Operadores Aritméticos
+## Requerimientos de la Calculadora sin Operadores Aritméticos
 
 ## Requerimientos Funcionales
 - El sistema debe permitir la ejecución continua sin necesidad de reiniciarse manualmente.
