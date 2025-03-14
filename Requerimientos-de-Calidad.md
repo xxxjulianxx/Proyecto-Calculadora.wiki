@@ -1,59 +1,67 @@
-1.R/
-Funcionales
+1. Requerimientos de la calculadora sin Operadores Aritméticos
 
-1. El sistema debe permitir al usuario seleccionar una operación (suma, resta, multiplicación, división).
-2. Debe recibir los números de entrada desde la línea de comandos.
-3. Debe calcular el resultado sin utilizar operadores aritméticos (+, -, *, /).
-4. Debe mostrar el resultado en la salida estándar.
-5. Debe permitir la ejecución continua hasta que el usuario decida salir.
-6. Debe ser extensible para futuras operaciones (factorial, potencia, raíz cuadrada).
+Requerimientos Funcionales
 
-No Funcionales
+El sistema debe permitir la ejecución continua sin necesidad de reiniciarse manualmente.
+El usuario debe poder seleccionar una operación entre suma, resta, multiplicación y división.
+El sistema debe recibir los datos de entrada desde la línea de comandos (stdin-- Entrada estándar).
+El cálculo de las operaciones debe realizarse sin el uso de los operadores aritméticos (+, -, *, /).
+El sistema debe mostrar el resultado de la operación en la salida estándar (stunt-- Salida estándar).
+El usuario debe poder seleccionar otra operación sin necesidad de reiniciar el programa.
+El sistema debe permitir al usuario finalizar la ejecución cuando lo indique.
+La solución debe ser flexible para la futura adición de nuevas operaciones como factorial, raíz cuadrada y potencia sin afectar la funcionalidad existente.
+Se deben implementar pruebas unitarias para cada operación matemática.
+Se deben realizar pruebas funcionales para verificar el correcto ingreso y salida de datos.
+Requerimientos No Funcionales
+La aplicación puede ser desarrollada en cualquier lenguaje de programación.
+El código debe seguir principios de modularidad para facilitar su mantenimiento y expansión.
+La aplicación debe responder en tiempo razonable a las solicitudes del usuario.
+Se debe garantizar la precisión en los cálculos para evitar errores numéricos significativos.
 
-1. Debe ser eficiente y rápido en la ejecución de operaciones.
-2. Debe ser modular para facilitar la integración de nuevas funciones.
-3. Debe ser tolerante a errores en la entrada del usuario.
-4. Debe contar con pruebas unitarias y funcionales
+2. Definición de ASR’s (Requisitos arquitectónicos significativos)
+Extensibilidad: La arquitectura del software debe permitir la adición de nuevas operaciones matemáticas sin afectar las funcionalidades existentes.
+Mantenibilidad: El código debe estar modularizado para facilitar la corrección de errores y la implementación de nuevas funciones.
+Seguridad: Debe manejar correctamente entradas inválidas para evitar errores en tiempo de ejecución.
+Usabilidad: La interacción con el usuario debe ser clara y sencilla a través de la línea de comandos.
 
-2.R// 
-Priorización de Atributos de Calidad
+3. Escenarios de Calidad
+Extensibilidad
+Contexto: Se desea agregar una nueva operación matemática, como el cálculo del factorial.
+Estímulo: Un desarrollador introduce la nueva operación en el código.
+Respuesta: El sistema acepta la modificación sin afectar las funcionalidades existentes.
+Medida: La nueva operación se integra correctamente sin necesidad de cambios significativos en el código base.
+Mantenibilidad
+Contexto: Un error en la función de multiplicación necesita ser corregido.
+Estímulo: Un desarrollador revisa y actualiza la implementación de la multiplicación.
+Respuesta: La modificación se realiza sin afectar otras funciones del sistema.
+Medida: El tiempo de modificación y prueba del código es mínimo.
+Seguridad
+Contexto: El usuario ingresa valores no numéricos o nulos.
+Estímulo: Se introduce un texto en lugar de un número.
+Respuesta: El sistema detecta la entrada inválida y solicita un nuevo ingreso sin fallar.
+Medida: El sistema no se bloquea y proporciona un mensaje de error adecuado.
+Usabilidad
+Contexto: Un usuario novato intenta utilizar la calculadora.
+Estímulo: El usuario ejecuta la aplicación y sigue las instrucciones.
+Respuesta: Puede operar la calculadora sin necesidad de instrucciones externas adicionales.
+Medida: El usuario completa una operación sin dificultades 
 
-Extensibilidad: Permitir agregar nuevas operaciones sin modificar las existentes.
-Fiabilidad: Manejo de errores en la entrada y ejecución precisa de operaciones.
-Usabilidad:Interfaz simple basada en la línea de comandos.
-Eficiencia:Algoritmos optimizados sin operadores aritméticos.
+4. Justificación de Decisiones Arquitectónicas
+Lenguaje de Programación: Python
+Motivo: Python es fácil de entender y utilizar para el desarrollador . Además, permite trabajar con bits de manera sencilla, lo cual es necesario para hacer cálculos sin los operadores aritméticos tradicionales.
+Interfaz de Línea de Comandos (CLI)
+Motivo: No se necesita una pantalla gráfica para usar la calculadora, lo que facilita su uso en cualquier computadora sin requerir instalación de software adicional.
+Código Organizado en Módulos
+Motivo: Cada operación matemática estará en su propia función dentro del código, lo que facilita hacer cambios o agregar nuevas funciones en el futuro sin afectar el resto del programa.
+Validación de Datos de Entrada
+Motivo: Si el usuario ingresa algo incorrecto (como letras en lugar de números o intenta dividir por cero), el sistema detectará el error y pedirá corregirlo sin que el programa se cierre inesperadamente.
+Uso de Algoritmos Alternativos en Lugar de Operadores Matemáticos
+Motivo: Como no se pueden usar los operadores tradicionales (+, -, *, /), se emplearán métodos basados en manipulación de bits para hacer las operaciones de manera eficiente.
+Ejecutar en un Bucle Continuo
+Motivo: El programa seguirá funcionando hasta que el usuario decida salir, permitiendo realizar múltiples cálculos sin necesidad de reiniciarlo cada vez.
+Fácil Expansión para Nuevas Operaciones
+Motivo: Si en el futuro se quieren agregar más funciones como raíz cuadrada o factorial, se podrá hacer sin modificar el código ya existente, lo que facilita el crecimiento del proyecto sin riesgos.
 
-
-3.R// 
-Definición de ASR’s (Architectural Significant Requirements)
-
-Extensibilidad: El sistema debe permitir agregar nuevas operaciones fácilmente
-Modularidad: Cada operación debe estar en su propia función o clase para mantener el código limpio.
-Gestión de Errores: Debe manejar entradas incorrectas y prevenir bloqueos del programa.
-Ejecución Continua: El usuario puede realizar múltiples operaciones sin reiniciar el programa.
-
-4.R// 
-Escenarios de Calidad
-
-Escenario 1 (Extensibilidad): Se debe poder agregar una nueva operación (ej. factorial) sin modificar el código existente.
-Escenario 2 (Fiabilidad): Si el usuario ingresa un valor no numérico, el sistema debe manejarlo y pedir la entrada nuevamente.
-Escenario 3 (Eficiencia): La operación de multiplicación y división debe ejecutarse en un tiempo aceptable sin operadores * y /.
-Escenario 4 (Usabilidad): La interfaz debe ser clara y fácil de entender para cualquier usuario.
-
-5.R// 
-Justificación de Decisiones Arquitectónicas
-
-Uso de estructuras modulares: Cada operación se maneja en una función separada para facilitar mantenimiento y extensibilidad.
-Uso de bucles y operaciones bit a bit: Para evitar el uso de operadores aritméticos, utilizaremos sumas iterativas, restas sucesivas y desplazamientos binarios.
-Entrada validada: Se usará try-except en Python para evitar fallos al ingresar valores no válidos.
-Ejecución en bucle: Permite continuar sin reiniciar el programa
-
-
-
-
-
-
-
-
-
+5. Plan de Pruebas Unitarias y Funcionales
+Se diseñarán pruebas unitarias para cada operación matemática implementada, asegurando que los algoritmos funcionan correctamente sin el uso de operadores aritméticos.
 
