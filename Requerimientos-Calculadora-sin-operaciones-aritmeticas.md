@@ -25,7 +25,7 @@
 - **Contexto:** El sistema es una calculadora matemática implementada en Python, que debe permitir fácil mantenimiento y extensibilidad.
 - **Estímulo:** Un desarrollador desea agregar una nueva operación matemática o modificar una existente sin afectar el resto del código.
 - **Respuesta:** La arquitectura del sistema separa las operaciones matemáticas, la interfaz de usuario y la validación en módulos distintos (operaciones.py, calculadora.py). Esto permite modificaciones localizadas sin impactar otros módulos.
-- **Medida:** Se debe poder agregar una nueva operación matemática editando solo operaciones.py y una pequeña parte de main.py. El tiempo estimado para la adición de una operación no debe superar los 10 minutos.
+- **Medida:** Se debe poder agregar una nueva operación matemática editando solo operaciones.py y una pequeña parte de calculadora.py. El tiempo estimado para la adición de una operación no debe superar los 10 minutos.
 
 ### **Extensibilidad**
 - **Contexto:** Se desea agregar una nueva operación matemática, como el cálculo del factorial.
