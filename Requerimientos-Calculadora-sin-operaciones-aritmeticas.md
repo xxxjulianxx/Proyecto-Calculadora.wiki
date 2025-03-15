@@ -20,6 +20,11 @@
 
 # Definición de ASR’s (Requisitos Arquitectónicos Significativos)
 
+### **Modularidad**
+
+El sistema debe estar diseñado en módulos independientes que permitan la reutilización y mantenimiento del código sin afectar otras partes.
+Decisión tomada: Se dividió el código en diferentes archivos (operaciones.py, interfaz.py, utilidades.py, main.py).
+
 ### **Extensibilidad**
 - **Contexto:** Se desea agregar una nueva operación matemática, como el cálculo del factorial.
 - **Estímulo:** Un desarrollador introduce la nueva operación en el código.
