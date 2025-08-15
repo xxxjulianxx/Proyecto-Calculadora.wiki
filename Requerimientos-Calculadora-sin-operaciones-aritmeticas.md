@@ -53,23 +53,23 @@
 
 # Justificación de Decisiones Arquitectónicas
 
-### **Lenguaje de Programación: Python**
-**Motivo:** Python es fácil de entender y permite trabajar con bits para realizar cálculos sin los operadores aritméticos tradicionales.
+### Lenguaje de Programación: Python
+Motivo: Python es fácil de entender y permite trabajar con bits para realizar cálculos sin los operadores aritméticos tradicionales.
 
-### **Interfaz de Línea de Comandos (CLI)**
-**Motivo:** No se necesita una interfaz gráfica, facilitando el uso en cualquier computadora sin instalación adicional.
+### Interfaz de Línea de Comandos (CLI)
+Motivo: No se necesita una interfaz gráfica, facilitando el uso en cualquier computadora sin instalación adicional.
 
-### **Código Organizado en Módulos**
-**Motivo:** Cada operación matemática estará en su propia función dentro del código, facilitando modificaciones o nuevas funciones sin afectar el resto.
+### Código Organizado en Módulos
+Motivo: Cada operación matemática estará en su propia función dentro del código, facilitando modificaciones o nuevas funciones sin afectar el resto.
 
-### **Validación de Datos de Entrada**
-**Motivo:** Si el usuario ingresa datos inválidos (ej. letras en lugar de números o división por cero), el sistema lo detectará y solicitará corrección sin cerrar el programa.
+### Validación de Datos de Entrada
+Motivo: Si el usuario ingresa datos inválidos (ej. letras en lugar de números o división por cero), el sistema lo detectará y solicitará corrección sin cerrar el programa.
 
-### **Uso de Algoritmos Alternativos en Lugar de Operadores Matemáticos**
+### Uso de Algoritmos Alternativos en Lugar de Operadores Matemáticos
 **Motivo:** Se utilizarán métodos basados en manipulación de bits para realizar operaciones sin `+`, `-`, `*`, `/`.
 
-### **Ejecución en un Bucle Continuo**
+### Ejecución en un Bucle Continuo
 **Motivo:** El programa seguirá funcionando hasta que el usuario decida salir, permitiendo múltiples cálculos sin reiniciar.
 
-### **Fácil Expansión para Nuevas Operaciones**
+### Fácil Expansión para Nuevas Operaciones
 **Motivo:** Se podrán agregar funciones como raíz cuadrada o factorial sin modificar el código existente.
